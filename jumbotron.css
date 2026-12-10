@@ -53,8 +53,6 @@ span.highlight {
 .profile-copy { min-width: 0; }
 .profile-copy h1 {
   margin: 0 0 22px;
-  font-size: 32px;
-  font-weight: 400;
   text-align: center;
 }
 .profile-bio { margin: 0 0 20px; line-height: 1.65; }
@@ -83,6 +81,5 @@ span.highlight {
   .profile-section { padding-top: 28px; }
   .profile-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .profile-photo-space:empty { display: none; }
-  .profile-copy h1 { font-size: 30px; }
   .profile-research { margin-top: 26px; }
 }
