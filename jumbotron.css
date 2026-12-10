@@ -36,3 +36,43 @@ span.highlight {
   .row > .col-md-3 { margin-top: 16px; margin-bottom: 14px; }
   .row > .col-md-3 img { max-height: 240px; width: auto; }
 }
+
+/* Introductory paragraph on the left, reserved portrait space on the right. */
+.profile-section {
+  width: 1080px;
+  padding-top: 42px;
+  padding-bottom: 14px;
+  font-size: 17px;
+}
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(220px, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+.profile-copy { min-width: 0; }
+.profile-copy h1 {
+  margin: 0 0 22px;
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+.profile-bio { margin: 0 0 20px; line-height: 1.65; }
+.profile-links { margin: 0; text-align: center; }
+.profile-links span { padding: 0 8px; }
+.profile-photo-space {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1 / 1;
+  justify-self: center;
+}
+.profile-photo-space img { display: block; width: 100%; height: auto; }
+.profile-research { margin-top: 32px; line-height: 1.65; }
+.profile-research p:last-child { margin-bottom: 0; }
+@media (max-width: 767px) {
+  .profile-section { padding-top: 28px; }
+  .profile-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .profile-photo-space:empty { display: none; }
+  .profile-copy h1 { font-size: 30px; }
+  .profile-research { margin-top: 26px; }
+}
