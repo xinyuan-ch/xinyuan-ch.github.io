@@ -58,8 +58,18 @@ span.highlight {
   text-align: center;
 }
 .profile-bio { margin: 0 0 20px; line-height: 1.65; }
-.profile-links { margin: 0; text-align: center; }
-.profile-links span { padding: 0 8px; }
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 32px;
+  margin: 0;
+  text-align: center;
+}
+.profile-links a { display: inline-flex; align-items: center; gap: 8px; }
+.contact-icon { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.hiring, .hiring a:link, .hiring a:visited, .hiring a:hover { color: #c00000; }
+.hiring a { text-decoration: underline; }
 .profile-photo-space {
   width: 100%;
   max-width: 280px;
