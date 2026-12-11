@@ -71,7 +71,7 @@ span.highlight {
   float: right;
   width: 280px;
   max-width: 100%;
-  margin: 0 64px 12px 80px;
+  margin: 0 80px 12px 112px;
 }
 .profile-photo-space img { display: block; width: 100%; height: auto; }
 .profile-research { clear: both; margin: 0; padding-top: 8px; }
