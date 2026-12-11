@@ -19,16 +19,6 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-.badge{
-    padding-left: .3rem;
-    padding-right: .3rem;
-    position: absolute;
-    margin-top: -1em;
-    margin-left: -.5em;
-    color: white;
-    background-color: #00369f;
-    font-size: .7em;
-}
 [hidden] { display: none !important; }
 .container { max-width: calc(100% - 24px); }
 @media (min-width: 1120px) { .container { max-width: 1080px; } }
