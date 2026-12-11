@@ -96,7 +96,9 @@
       "bytes": 1127585,
       "duration_ms": 5080,
       "active": false,
-      "active_teaser": "publications/files/shotdirector.gif"
+      "active_teaser": "publications/files/shotdirector-multi-angle.gif",
+      "active_source": "https://uknowsth.github.io/ShotDirector/static/video/A.Kid.For.Two.Farthings.1955.1080p.BluRay.x264-[YTS.LT]_259_18_26_1021__compressed_.mp4",
+      "active_description": "First Multi-Angle result: elderly man in a hat. Single-video GIF, 416 × 240, 12 fps."
     },
     "cinetrans": {
       "file": "cinetrans-results.gif",
@@ -143,6 +145,17 @@
       "duration_ms": 5080,
       "active": false,
       "active_teaser": "publications/files/cinetrans.gif"
+    },
+    "cinemo": {
+      "active_teaser": "publications/files/cinemo-fixed.gif",
+      "source": "https://wyhsirius.github.io/img/cinemo.gif",
+      "description": "Re-encoded all complete source frames with a shared palette, removed the corrupt final frame, and reduced playback rate to 6.25 fps. 520 × 300."
+    },
+    "sinsr": {
+      "active_teaser": "publications/files/sinsr-wyf0912.webp",
+      "source": "https://wyf0912.github.io/images/cvpr24.webp",
+      "source_page": "https://wyf0912.github.io/",
+      "description": "Original street-scene super-resolution comparison image, unmodified, 800 × 433."
     }
   },
   "resources": {
