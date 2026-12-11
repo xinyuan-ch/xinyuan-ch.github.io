@@ -53,7 +53,7 @@ span.highlight {
   font-weight: 500;
   text-align: center;
 }
-.profile-bio { margin: 0 0 20px; }
+.profile-bio { display: flow-root; margin: 0 0 20px; }
 .profile-links {
   display: flex;
   flex-wrap: wrap;
@@ -71,11 +71,14 @@ span.highlight {
   float: right;
   width: 280px;
   max-width: 100%;
-  margin: 0 0 20px 40px;
+  margin: 0 64px 12px 80px;
 }
 .profile-photo-space img { display: block; width: 100%; height: auto; }
-.profile-research { clear: both; margin: 0; padding-top: 12px; }
+.profile-research { clear: both; margin: 0; padding-top: 8px; }
 .profile-research p:last-child { margin-bottom: 0; }
+@media (min-width: 768px) and (max-width: 991px) {
+  .profile-photo-space { width: 240px; margin-right: 24px; margin-left: 40px; }
+}
 @media (max-width: 767px) {
   .profile-section { padding-top: 28px; }
   .profile-layout { display: flex; flex-direction: column; }
