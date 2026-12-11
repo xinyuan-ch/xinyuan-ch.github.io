@@ -83,3 +83,7 @@ span.highlight {
   .profile-photo-space:empty { display: none; }
   .profile-research { margin-top: 26px; }
 }
+
+/* Keep each author's full name together; wrap only between authors. */
+.publication-author { display: inline-block; white-space: nowrap; }
+.publication-authors { margin: 0; }
