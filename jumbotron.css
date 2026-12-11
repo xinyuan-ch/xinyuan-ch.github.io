@@ -87,3 +87,12 @@ span.highlight {
 /* Keep each author's full name together; wrap only between authors. */
 .publication-author { display: inline-block; white-space: nowrap; }
 .publication-authors { margin: 0; }
+
+/* Landscape teasers keep the complete original figure or video visible. */
+.row > .col-md-3 img.publication-teaser {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
