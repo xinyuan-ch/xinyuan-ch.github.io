@@ -1,0 +1,162 @@
+{
+  "canvas": [
+    416,
+    240
+  ],
+  "aspect_ratio": "26:15",
+  "layout": "2x2",
+  "fps": 12,
+  "projects": {
+    "deform": {
+      "file": "deform-results.gif",
+      "sources": [
+        {
+          "project": "deform",
+          "index": 0,
+          "url": "https://nemosunny.github.io/DeforM-ProjectPage/static/deform_video/DeforM_1.mp4",
+          "width": 1248,
+          "height": 704,
+          "duration": 4.1,
+          "bytes": 706139
+        },
+        {
+          "project": "deform",
+          "index": 2,
+          "url": "https://nemosunny.github.io/DeforM-ProjectPage/static/deform_video/DeforM_2.mp4",
+          "width": 1248,
+          "height": 704,
+          "duration": 4.1,
+          "bytes": 551038
+        },
+        {
+          "project": "deform",
+          "index": 4,
+          "url": "https://nemosunny.github.io/DeforM-ProjectPage/static/deform_video/DeforM_5.mp4",
+          "width": 1248,
+          "height": 704,
+          "duration": 4.2,
+          "bytes": 1044797
+        },
+        {
+          "project": "deform",
+          "index": 5,
+          "url": "https://nemosunny.github.io/DeforM-ProjectPage/static/deform_video/DeforM_6.mp4",
+          "width": 1248,
+          "height": 704,
+          "duration": 4.2,
+          "bytes": 903522
+        }
+      ],
+      "frames": 50,
+      "bytes": 1272561,
+      "duration_ms": 4160
+    },
+    "shotdirector": {
+      "file": "shotdirector-results.gif",
+      "sources": [
+        {
+          "project": "shotdirector",
+          "index": 0,
+          "url": "https://uknowsth.github.io/ShotDirector/static/video/art_18_26_65__compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 185957
+        },
+        {
+          "project": "shotdirector",
+          "index": 1,
+          "url": "https://uknowsth.github.io/ShotDirector/static/video/Leatherheads.2008.1080p.BluRay.x264.AAC5.1-[YTS.MX]_387_18_26_65__compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 87509
+        },
+        {
+          "project": "shotdirector",
+          "index": 2,
+          "url": "https://uknowsth.github.io/ShotDirector/static/video/Beethovens.Treasure.Tail.2014.1080p.BluRay.x264.YIFY_753_18_26_103_trans_compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 212229
+        },
+        {
+          "project": "shotdirector",
+          "index": 3,
+          "url": "https://uknowsth.github.io/ShotDirector/static/video/Angels.Wild.Women.1972.1080p.BluRay.x264.AAC-[YTS.MX]_400_18_26_96__compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 252062
+        }
+      ],
+      "frames": 61,
+      "bytes": 1127585,
+      "duration_ms": 5080
+    },
+    "cinetrans": {
+      "file": "cinetrans-results.gif",
+      "sources": [
+        {
+          "project": "cinetrans",
+          "index": 0,
+          "url": "https://uknowsth.github.io/CineTrans/static/video/green_eyes_compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 221284
+        },
+        {
+          "project": "cinetrans",
+          "index": 1,
+          "url": "https://uknowsth.github.io/CineTrans/static/video/jogging_compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 201996
+        },
+        {
+          "project": "cinetrans",
+          "index": 4,
+          "url": "https://uknowsth.github.io/CineTrans/static/video/valley_compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 361411
+        },
+        {
+          "project": "cinetrans",
+          "index": 5,
+          "url": "https://uknowsth.github.io/CineTrans/static/video/band_compressed_.mp4",
+          "width": 832,
+          "height": 480,
+          "duration": 5.0625,
+          "bytes": 345907
+        }
+      ],
+      "frames": 61,
+      "bytes": 2183225,
+      "duration_ms": 5080
+    }
+  },
+  "resources": {
+    "deform": {
+      "code": "https://github.com/nemosunny/DeforM-code",
+      "weights": "https://huggingface.co/NemoSunny/deform-ckpt"
+    },
+    "shotdirector": {
+      "code": "https://github.com/UknowSth/ShotDirector",
+      "weights": "https://huggingface.co/NumlockUknowSth/ShotDirector",
+      "dataset_status": "ShotWeaver is marked unreleased in the official README and project page."
+    },
+    "cinetrans": {
+      "code": "https://github.com/Vchitect/CineTrans",
+      "weights_dit": "https://huggingface.co/NumlockUknowSth/CineTrans-DiT",
+      "weights_unet": "https://huggingface.co/NumlockUknowSth/CineTrans-Unet",
+      "dataset": "https://huggingface.co/datasets/NumlockUknowSth/Cine250K",
+      "dataset_contents": "CSV metadata and scripts to download videos and extract clips."
+    }
+  },
+  "checked_date": "2026-12-11"
+}
